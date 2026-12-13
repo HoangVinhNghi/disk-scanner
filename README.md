@@ -37,3 +37,7 @@ python diskspace.py C --top 100 --min-mb 50 --days 30
 Danh sách ổ gồm ổ trong máy và ổ USB; không có ổ mạng và ổ CD. Tool không đếm junction/symlink và file OneDrive chỉ có trên mây. File hard link (nhiều trong WinSxS) bị đếm mỗi tên một lần, nên tổng có thể lớn hơn phần "đã dùng".
 
 Cần Python 3.8 trở lên (có sẵn tkinter), không cần cài thêm gói.
+
+## Giấy phép
+
+MIT — xem [LICENSE](LICENSE).
